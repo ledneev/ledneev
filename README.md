@@ -6,21 +6,17 @@ I'm at the beginning of my exciting journey into web development, actively learn
 
 ---
 
-### 🛠️ My Tech Stack & Tools
+<div align="center">
 
-**Core:**
-*   HTML5, CSS3 (including Flexbox, Grid, adaptive layout)
-*   JavaScript (ES6+)
-*   TypeScript (learning & applying in projects)
-*   React (components, hooks, basic state management)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ledneev&show_icons=true&theme=dark&count_private=true)
 
-**Ecosystem & Tools:**
-*   **Version Control:** Git, GitHub
-*   **Build Tools:** Vite, Webpack (understanding of configuration and purpose)
-*   **Design & Prototyping:** Figma (able to work with layouts)
-*   **Package Manager:** npm
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ledneev&layout=compact&theme=dark)
 
----
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ledneev&theme=darkhub&no-frame=true&row=2&column=4)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ledneev&theme=react-dark)
+
+</div>
 
 ### 🚀 What I'm Currently Doing
 *   📚 Deepening my knowledge of **React** and **TypeScript**.
